@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roberto Valdés Pedroso – Contacto</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-orb bg-orb-3"></div>
+  </div>
+
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">RVP</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li><a href="servicios.html" class="nav-link">Servicios</a></li>
+        <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="page-content">
+
+    <section class="section">
+      <div class="container">
+
+        <div class="section-heading center reveal">
+          <div class="section-tag">Hablemos</div>
+          <h1 class="section-title">Ponerse en <span>Contacto</span></h1>
+          <p class="section-sub">¿Tienes un proyecto en mente? Escríbeme y te respondo a la brevedad.</p>
+        </div>
+
+        <div class="contact-layout reveal">
+
+          <div class="contact-info-block">
+
+            <div class="availability">
+              <div class="availability-dot"></div>
+              Disponible para proyectos
+            </div>
+
+            <div class="contact-info-title">Información directa</div>
+
+            <a href="tel:+84393482984" class="contact-item">
+              <div class="icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="url(#gc1)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <defs>
+                    <linearGradient id="gc1" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#a78bfa"/>
+                      <stop offset="100%" stop-color="#60a5fa"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.61 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.59a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <div class="contact-text">
+                <span class="contact-label">Teléfono</span>
+                <span class="contact-value">+84 393-48-2984</span>
+              </div>
+            </a>
+
+            <a href="mailto:robertovaldes092@gmail.com" class="contact-item">
+              <div class="icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="url(#gc2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <defs>
+                    <linearGradient id="gc2" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#a78bfa"/>
+                      <stop offset="100%" stop-color="#60a5fa"/>
+                    </linearGradient>
+                  </defs>
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+              </div>
+              <div class="contact-text">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">robertovaldes092@gmail.com</span>
+              </div>
+            </a>
+
+            <div class="social-links">
+              <a href="#" class="social-link" title="GitHub">🐱</a>
+              <a href="#" class="social-link" title="LinkedIn">💼</a>
+              <a href="#" class="social-link" title="Twitter/X">🐦</a>
+            </div>
+
+          </div>
+
+          <div class="contact-form-wrap">
+            <form id="contact-form" onsubmit="handleSubmit(event)">
+
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label class="form-label" for="name">Nombre</label>
+                  <input class="form-input" type="text" id="name" name="name" placeholder="Tu nombre" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="email">Email</label>
+                  <input class="form-input" type="email" id="email" name="email" placeholder="tu@email.com" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="subject">Asunto</label>
+                <input class="form-input" type="text" id="subject" name="subject" placeholder="¿En qué puedo ayudarte?" />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="message">Mensaje</label>
+                <textarea class="form-textarea" id="message" name="message" placeholder="Cuéntame sobre tu proyecto..."></textarea>
+              </div>
+
+              <button type="submit" class="btn-submit">Enviar mensaje →</button>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <span class="footer-brand">RVP</span>
+      <span class="footer-copy">© 2026 Roberto Valdés Pedroso · Todos los derechos reservados</span>
+      <nav class="footer-links">
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      const btn = e.target.querySelector('.btn-submit');
+      btn.textContent = 'Mensaje enviado ✓';
+      btn.style.background = 'linear-gradient(135deg, #059669, #0891b2)';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.textContent = 'Enviar mensaje →';
+        btn.style.background = '';
+        btn.disabled = false;
+        e.target.reset();
+      }, 3000);
+    }
+  </script>
+</body>
+</html>
